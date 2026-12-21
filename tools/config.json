@@ -1,0 +1,33 @@
+{
+ "n": 3376,
+ "name": "Money Math Pattern Finder",
+ "function": "spots the pattern in budgets and change from three values and predicts a later term",
+ "palette": "#4ade80",
+ "layout": "rail",
+ "port": 33760,
+ "defaults": [
+  20.0,
+  21.0,
+  23.0,
+  12.0
+ ],
+ "result": [
+  86.0,
+  1.0,
+  1.0,
+  1.5
+ ],
+ "inputs": [
+  "First value",
+  "Second value",
+  "Third value",
+  "Predict term number"
+ ],
+ "outputs": [
+  "Predicted term",
+  "First jump",
+  "Jump growth",
+  "Average jump"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"60\" r=\"42\" fill=\"none\" stroke=\"#4ade80\" stroke-width=\"8\"/><text x=\"60\" y=\"76\" font-size=\"42\" text-anchor=\"middle\" fill=\"#4ade80\" font-family=\"sans-serif\" font-weight=\"bold\">$</text></svg>"
+}
