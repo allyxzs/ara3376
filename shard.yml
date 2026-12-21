@@ -1,0 +1,10 @@
+name: ara3376
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Money Math Pattern Finder — spots the pattern in budgets and change from three values and predicts a later term (ARA 3376, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3376:
+    main: src/main.cr
